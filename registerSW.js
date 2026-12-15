@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/hongusan-hike-preview/sw.js', { scope: '/hongusan-hike-preview/' })})}
